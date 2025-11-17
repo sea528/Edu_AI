@@ -1,0 +1,7 @@
+{
+  "name": "Life's Four Cuts",
+  "description": "A fun, interactive digital photo booth to capture four memorable moments.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
